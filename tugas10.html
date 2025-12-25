@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 10 - PERTEMUAN 10 IFRAME</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 10 IFRAME</h1>
+            <p>Tugas Pertemuan 10</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas9.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas11.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <div class="iframe-desktop-wrapper">
+   <iframe 
+      src="https://www.instagram.com/" 
+      class="iframe">
+    </iframe>
+</div>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 10 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 10: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+    </script>
+</body>
+</html>

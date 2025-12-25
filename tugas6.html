@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 6 - PERTEMUAN 6 BULLET NUMBERING DAN LIST</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-box {
+            text-align: left;
+            background: #fff;
+            padding: 30px !important;
+            border-radius: 8px;
+        }
+        .preview-box h3 {
+            color: #2c3e50;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+        }
+        /* Style Dasar List */
+        .preview-box ol, .preview-box ul {
+            padding-left: 25px;
+        }
+        .preview-box li {
+            margin-top: 10px;
+            padding-left: 5px;
+        }
+        /* Menghapus Garis Bantu tapi tetap memberikan jarak (indentasi) */
+        .preview-box li > ol, 
+        .preview-box li > ul {
+            margin-top: 10px;
+            margin-left: 5px;
+            padding-left: 30px; /* Jarak tetap ada agar hierarki terlihat */
+        }
+        /* Efek Hover */
+        .preview-box li:hover {
+            color: #3498db;
+        }
+        /* Membuat bullet/numbering tetap rapi */
+        .preview-box ol[type="1"] > li { font-weight: bold; color: #2c3e50; font-size: 1.1rem; }
+        .preview-box ol ol li { font-weight: normal; color: #444; font-size: 1rem; }
+        .preview-box ul li { color: #666; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 6 BULLET NUMBERING DAN LIST</h1>
+            <p>Tugas Pertemuan 6</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas5.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas7.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <h3>Komponen yang Membangun Sistem Komputer</h3>
+
+    <ol type="1">
+      <li>Hardware
+        <ol type="A">
+          <li>Input Device
+            <ul type="square">
+              <li>Mouse</li>
+              <li>Keyboard</li>
+              <li>Joystick</li>
+            </ul>
+          </li>
+          <li>Output Device
+            <ol type="i">
+              <li>Monitor</li>
+              <li>Printer</li>
+              <li>Speaker</li>
+            </ol>
+          </li>
+          <li>Process
+            <ul type="circle">
+              <li>Central Processing Unit</li>
+            </ul>
+          </li>
+        </ol>
+      </li>
+
+      <li>Software
+        <ol type="a">
+          <li>Operating System
+            <ul type="circle">
+              <li>Windows</li>
+              <li>Unix</li>
+              <li>Linux</li>
+            </ul>
+          </li>
+          <li>Programming Language
+            <ul type="square">
+              <li>Delphi</li>
+              <li>Cobol</li>
+              <li>RPG</li>
+            </ul>
+          </li>
+          <li>Utility Program</li>
+        </ol>
+      </li>
+    </ol>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 6 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 6: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+    </script>
+</body>
+</html>

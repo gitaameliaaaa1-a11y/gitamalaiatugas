@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 16 - PERTEMUAN 16 TIPE DATA DAN OPERATOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-box form {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #eee;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .preview-box input, .preview-box select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; /* Agar padding tidak menambah lebar */
+        }
+        .preview-box button {
+            width: 100%;
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .preview-box button:hover {
+            background: #219150;
+        }
+        #hasil {
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-top: 20px;
+            min-height: 40px; /* Menjaga layout tidak loncat */
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 16 TIPE DATA DAN OPERATOR</h1>
+            <p>Tugas Pertemuan 16</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas15.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas17.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <h2>Kalkulator Sederhana</h2>
+    <form onsubmit="event.preventDefault(); hitung();">
+        <label for="angka1">Angka 1:</label>
+        <input type="number" id="angka1" required><br><br>
+
+        <label for="operator">Operator:</label>
+        <select id="operator" required>
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select><br><br>
+
+        <label for="angka2">Angka 2:</label>
+        <input type="number" id="angka2" required><br><br>
+
+        <button type="submit">Hitung</button>
+    </form>
+
+    <p id="hasil"></p>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 16 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 16: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+
+        function hitung() {
+            // Ambil nilai input
+            var angka1 = parseFloat(document.getElementById('angka1').value);
+            var angka2 = parseFloat(document.getElementById('angka2').value);
+            var operator = document.getElementById('operator').value;
+            var hasil;
+
+            // Logika perhitungan (Switch Case)
+            switch (operator) {
+                case '+':
+                    hasil = angka1 + angka2;
+                    break;
+                case '-':
+                    hasil = angka1 - angka2;
+                    break;
+                case '*':
+                    hasil = angka1 * angka2;
+                    break;
+                case '/':
+                    if (angka2 !== 0) {
+                        hasil = angka1 / angka2;
+                    } else {
+                        hasil = "Error: Tidak bisa dibagi 0";
+                    }
+                    break;
+                default:
+                    hasil = "Operator tidak valid";
+            }
+
+            // Tampilkan hasil
+            document.getElementById('hasil').innerHTML = "Hasil: " + hasil;
+        }
+    </script>
+</body>
+</html>

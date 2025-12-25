@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 5 - PERTEMUAN 5 HYPERLINK</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-box {
+            background: #fff;
+            padding: 30px !important;
+            text-align: left;
+            line-height: 1.8;
+            color: #444;
+        }
+        .navbar-pertemuan5 {
+            background: #34495e;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        .navbar-pertemuan5 a {
+            color: #ecf0f1;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            padding: 5px 12px;
+            border-radius: 3px;
+            transition: background 0.3s;
+        }
+        .navbar-pertemuan5 a:hover {
+            background: #3498db;
+        }
+        .preview-box p {
+            margin-bottom: 15px;
+        }
+        .preview-box a {
+            color: #3498db;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 1px dashed #3498db;
+        }
+        .preview-box a:hover {
+            color: #2980b9;
+            border-bottom-style: solid;
+        }
+        .footer-text {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            color: #888;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 5 HYPERLINK</h1>
+            <p>Tugas Pertemuan 5</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas4.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas6.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <nav class="navbar-pertemuan5">
+        <a href="home.html">Home</a>
+        <a href="profil.html">Profil</a>
+        <a href="about.html">About</a>
+        <a href="galery.html">Gallery</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+        <p>
+            Assalammualaikum Wr. Wb.<br>
+            Apakabar semua. Salam kenal ini adalah web perdanaku.
+            Web ini berisi informasi tentang kegemaranku.
+        </p>
+
+        <p>
+            Semoga web ini dapat menginspirasi Anda pada waktu liburan.
+            <a href="https://www.google.com" target="_blank">Google</a>
+        </p>
+
+        <p>
+            Silakan hubungi saya jika ada yang ingin didiskusikan melalui
+            <a href="mailto:endarnirmala@gmail.com">Email</a>
+        </p>
+
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 5 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 5: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+    </script>
+</body>
+</html>

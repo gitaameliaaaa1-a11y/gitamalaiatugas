@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 8 - PERTEMUAN 8 FORM</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 8 FORM</h1>
+            <p>Tugas Pertemuan 8</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas7.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas9.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <form>
+      <h2>Free Registration</h2>
+      <table cellpadding="5" cellspacing="0">
+        <tr>
+          <td>Nama</td>
+          <td>:</td>
+          <td><input type="text" size="15" name="nama"></td>
+        </tr>
+        <tr>
+          <td>Tgl Lahir</td>
+          <td>:</td>
+          <td>
+            <input type="text" size="4" name="tgl"> /
+            <input type="text" size="4" name="bln"> /
+            <input type="text" size="6" name="thn">
+          </td>
+        </tr>
+        <tr>
+          <td>Alamat</td>
+          <td>:</td>
+          <td><textarea name="alamat" rows="2" cols="40"></textarea></td>
+        </tr>
+        <tr>
+          <td>Kota</td>
+          <td>:</td>
+          <td><input type="text" size="20" name="kota"></td>
+        </tr>
+        <tr>
+          <td>Pekerjaan</td>
+          <td>:</td>
+          <td>
+            <select name="pekerjaan">
+              <option value="Tani">Tani</option>
+              <option value="Guru">Guru</option>
+              <option value="Pegawai">Pegawai</option>
+              <option value="Wiraswasta">Wiraswasta</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>:</td>
+          <td>
+            <input type="radio" name="jk" value="Laki-Laki"> Laki-Laki
+            <input type="radio" name="jk" value="Perempuan"> Perempuan
+          </td>
+        </tr>
+        <tr>
+          <td>Hobby</td>
+          <td>:</td>
+          <td>
+            <input type="checkbox" name="hobby" value="Reading"> Reading<br>
+            <input type="checkbox" name="hobby" value="Sport"> Sport<br>
+            <input type="checkbox" name="hobby" value="Singing"> Singing<br>
+            <input type="checkbox" name="hobby" value="Traveling"> Traveling
+          </td>
+        </tr>
+        <tr>
+          <td></td><td></td>
+          <td>
+            <input type="submit" value="Kirim">
+            <input type="reset" value="Cancel">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 8 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 8: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+    </script>
+</body>
+</html>

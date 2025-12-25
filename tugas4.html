@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 4 - PERTEMUAN 4 MENAMPILKAN GAMBAR, SUARA DAN VIDEO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-section {
+            text-align: center;
+        }
+        .foto-container {
+            margin: 20px 0;
+        }
+        .foto {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 5px solid #fff;
+            transition: transform 0.3s ease;
+        }
+        .foto:hover {
+            transform: scale(1.02);
+        }
+        .video-container {
+            margin: 30px 0;
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        video {
+            width: 100%;
+            display: block;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 4 MENAMPILKAN GAMBAR, SUARA DAN VIDEO</h1>
+            <p>Tugas Pertemuan 4</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="task-nav">
+            <a href="tugas3.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas5.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+                <div class="preview-box">
+                    <h2>Menampilkan Foto</h2>
+                    <div class="foto-container">
+                        <img src="foto.jpg" class="foto" alt="gambarku">
+                    </div>
+
+                    <h2>Pemutar Video Interaktif</h2>
+                    <div class="video-container">
+                        <video id="videoku" controls>
+                            <source src="vidio.mp4" type="video/mp4">
+                            Browser Anda tidak mendukung tag video.
+                        </video>
+                    </div>
+                </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 4 loaded');
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 4: ' + this.innerText);
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2 - PERTEMUAN 2 BASIC TAG HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-light">
+
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 2 BASIC TAG HTML</h1>
+            <p>Tugas Pertemuan 2</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="task-nav">
+            <a href="tugas1.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas3.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    Selamat Datang Pada website kumpulan film-film terkenal. Pada website ini kami menginformasikan film Brillian David Lean:
+    <br>
+    <hr width="75%" size="3" color="blue" align="left">
+    <h1>Produksi Film Sam Spigel</h1>
+    <h2>Jembatan diatas sungai Kwai (1957)</h2>
+    <p>
+      Film ini diproduksi oleh Sam Spiegel, pertama dari film-film blockbuster Lean, dan menambahkan
+      aktor muda William Holden, serta menampilkan pertunjukan yang sangat luar biasa dari Sessue Hayakawa.
+    </p>
+    <h3>Lawrence dari Arabia</h3>
+    Salah satu film favorit sepanjang masa. Film ini menggambarkan petualangan yang dibintangi oleh Peter O'Toole,
+    menjadikan Lean sebagai sutradara yang luar biasa dalam skala besar.
+    <hr>
+    <h4>Tahun-tahun yang akan datang</h4>
+    <h5>Dokter Zhivago (1965)</h5>
+    <h6>Putri Ryan (1970)</h6>
+    <hr>
+    Informasi ini dikelola oleh Admin Daves Thomas.
+  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 2 loaded');
+            
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 2: ' + this.innerText);
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>

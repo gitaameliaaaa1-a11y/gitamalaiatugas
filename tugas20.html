@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 20 - PERTEMUAN 20 BINTANG SIKU SIKU</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-box {
+            text-align: center;
+        }
+        .preview-box input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            width: 100px;
+            margin-right: 10px;
+            text-align: center;
+        }
+        .preview-box button {
+            padding: 10px 20px;
+            background: #e74c3c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .preview-box button:hover {
+            background: #c0392b;
+        }
+        #hasil {
+            margin-top: 30px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.5rem;
+            line-height: 1;
+            color: #2c3e50;
+            background: #fdfdfd;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            min-width: 150px;
+            border: 1px dashed #ccc;
+            text-align: left; /* Berbeda dengan sama kaki, siku-siku rata kiri */
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 20 BINTANG SIKU SIKU</h1>
+            <p>Tugas Pertemuan 20</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas19.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="#" class="nav-btn disabled" style="pointer-events: none; opacity: 0.5;">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Kode -->
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <h2>Membuat Bintang Siku-Siku</h2>
+
+<p>Masukkan jumlah baris:</p>
+<input type="number" id="jumlah" min="1">
+<button onclick="buatBintang()">Proses</button>
+
+<pre id="hasil"></pre>
+    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyCode(elementId) {
+            const code = document.getElementById(elementId).innerText;
+            navigator.clipboard.writeText(code).then(() => {
+                alert('Kode berhasil disalin!');
+            });
+        }
+    </script>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Tugas 20 loaded');
+            
+            // Contoh interaksi: Menambahkan efek klik pada judul
+            const header = document.querySelector('.task-header h1');
+            if (header) {
+                header.style.cursor = 'pointer';
+                header.addEventListener('click', function() {
+                    alert('Ini adalah Tugas 20: ' + this.innerText);
+                });
+            }
+
+            // Tambahkan logika JavaScript tambahan di bawah ini sesuai kebutuhan tugas
+        });
+
+        function buatBintang() {
+            const n = parseInt(document.getElementById("jumlah").value);
+            const output = document.getElementById("hasil");
+            let text = "";
+
+            if (isNaN(n) || n < 1) {
+                alert("Masukkan jumlah baris yang valid (minimal 1).");
+                return;
+            }
+
+            // Loop Baris
+            for (let i = 1; i <= n; i++) {
+                // Loop Bintang
+                // Jumlah bintang sama dengan nomor baris (Baris 1 = 1*, Baris 2 = 2*, dst)
+                for (let j = 1; j <= i; j++) {
+                    text += "*";
+                }
+                
+                // Baris Baru
+                text += "\n";
+            }
+
+            output.innerText = text;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 9 - PERTEMUAN 9 FRAME</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .preview-box table {
+            width: 100%;
+            border-collapse: collapse;
+            min-height: 400px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .preview-box td {
+            vertical-align: top;
+            border: 1px solid #ddd;
+        }
+        /* Style Kolom Menu (Kiri) */
+        #menu {
+            width: 25%;
+            background-color: #2c3e50;
+            padding: 20px;
+            color: white;
+        }
+        #menu h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #34495e;
+            padding-bottom: 10px;
+            color: #ecf0f1;
+        }
+        #menu a {
+            display: block;
+            color: #bdc3c7;
+            text-decoration: none;
+            padding: 10px;
+            margin-bottom: 5px;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        #menu a:hover, #menu a.active {
+            background-color: #3498db;
+            color: white;
+            padding-left: 15px;
+        }
+        /* Style Kolom Konten (Kanan) */
+        #konten-pertemuan9 {
+            padding: 40px;
+            background-color: #fff;
+            width: 75%;
+        }
+        #konten-pertemuan9 h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+        #konten-pertemuan9 p {
+            line-height: 1.6;
+            color: #555;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <!-- Header Tugas -->
+    <header class="task-header">
+        <div class="container">
+            <h1>PERTEMUAN 9 FRAME</h1>
+            <p>Tugas Pertemuan 9</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigasi -->
+        <div class="task-nav">
+            <a href="tugas8.html" class="nav-btn " style="">
+                <i class="fas fa-chevron-left"></i> Sebelumnya
+            </a>
+            <a href="index.html" class="nav-btn">
+                <i class="fas fa-home"></i> Kembali ke Menu
+            </a>
+            <a href="tugas10.html" class="nav-btn " style="">
+                Selanjutnya <i class="fas fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="task-content">
+            <!-- Kolom Preview -->
+            <div class="preview-section">
+                <div class="section-label">
+                    <span><i class="fas fa-desktop"></i> Hasil Preview</span>
+                </div>
+                <div class="preview-box">
+                    <table>
+                        <tr>
+                            <td id="menu">
+                                <h2>Menu</h2>
+                                <a href="javascript:void(0)" onclick="tampilkanHalaman('home')" class="menu-link active">Beranda</a>
+                                <a href="javascript:void(0)" onclick="tampilkanHalaman('profil')" class="menu-link">Profil</a>
+                                <a href="javascript:void(0)" onclick="tampilkanHalaman('portofolio')" class="menu-link">Portofolio</a>
+                                <a href="javascript:void(0)" onclick="tampilkanHalaman('kontak')" class="menu-link">Kontak</a>
+                            </td>
+                            <td id="konten-pertemuan9">
+                                <!-- Konten Default -->
+                                <h2>Selamat Datang</h2>
+                                <p>Ini adalah halaman utama dari simulasi Frame.</p>
+                                <p>Silakan klik menu di sebelah kiri untuk melihat konten lainnya.</p>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Sesuai Tugas -->
+    <script>
+        // Data Konten Simulasi
+        const kontenData = {
+            'home': `<h2>Selamat Datang</h2><p>Ini adalah halaman utama dari simulasi Frame.</p><p>Silakan klik menu di sebelah kiri untuk melihat konten lainnya.</p>`,
+            'profil': `<h2>Profil Saya</h2><p>Nama: <b>Admin Web</b></p><p>Pekerjaan: Web Developer</p><p>Hobi: Coding dan Membaca.</p>`,
+            'portofolio': `<h2>Portofolio</h2><p>Berikut adalah beberapa proyek yang pernah saya kerjakan:</p><ul><li>Web Sekolah</li><li>Sistem Informasi Toko</li><li>Landing Page Produk</li></ul>`,
+            'kontak': `<h2>Hubungi Kami</h2><p>Email: admin@contoh.com</p><p>Telepon: 08123456789</p><p>Alamat: Jl. Teknologi No. 1</p>`
+        };
+
+        function tampilkanHalaman(page) {
+            const kontenDiv = document.getElementById('konten-pertemuan9');
+            const links = document.querySelectorAll('.menu-link');
+
+            // Ganti Konten
+            if (kontenData[page]) {
+                kontenDiv.innerHTML = kontenData[page];
+            }
+
+            // Update Active State pada Menu
+            links.forEach(link => {
+                link.classList.remove('active');
+                // Logika sederhana untuk highlight menu yang diklik
+                if (link.getAttribute('onclick').includes(page)) {
+                    link.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
